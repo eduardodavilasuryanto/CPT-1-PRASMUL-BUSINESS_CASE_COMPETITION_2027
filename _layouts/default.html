@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title }}</title>
+<style>
+html, body { background: #fff; color: #000; }
+body { margin: 0; font-family: "Times New Roman", Times, serif; font-size: 17px; line-height: 1.55; }
+main { max-width: 860px; margin: 0 auto; padding: 24px 16px 60px; }
+p, li, dd { overflow-wrap: anywhere; }
+a { color: #000; text-decoration: underline; }
+nav.top { text-align: center; font-size: 14px; line-height: 1.7; }
+nav.top b { font-size: 16px; letter-spacing: 1px; }
+nav.top + hr { margin-top: 14px; }
+h1 { font-size: 30px; text-align: center; line-height: 1.25; margin: 24px 0 8px; }
+h1 + p { text-align: center; }
+h2 { font-size: 21px; letter-spacing: 0.5px; margin: 34px 0 8px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+h4 { font-size: 17px; margin: 20px 0 6px; }
+hr { border: 0; border-top: 1px solid #000; margin: 28px 0; }
+table { border-collapse: collapse; font-size: 14px; line-height: 1.4; margin: 12px 0; display: block; overflow-x: auto; max-width: 100%; }
+th, td { border: 1px solid #000; padding: 4px 8px; text-align: left; vertical-align: top; }
+th { font-weight: bold; }
+img { display: block; max-width: 100%; height: auto; margin: 14px auto; }
+code { font-family: "Courier New", Courier, monospace; font-size: 14px; }
+pre { font-family: "Courier New", Courier, monospace; font-size: 13px; border: 1px solid #000; padding: 10px; overflow-x: auto; }
+blockquote { margin: 12px 0; padding-left: 14px; border-left: 2px solid #000; }
+footer { text-align: center; font-size: 14px; border-top: 1px solid #000; margin-top: 44px; padding-top: 14px; }
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  h1 { font-size: 24px; }
+}
+@media print { nav.top, footer { display: none; } }
+</style>
+</head>
+<body>
+<main id="top">
+<nav class="top" aria-label="Site">
+<b>ABCD</b><br>
+GREEN SANDS BUSINESS CASE<br>
+<a href="{{ '/final-report-v3.html' | relative_url }}">Final Report v3</a> · <a href="{{ '/' | relative_url }}">Scripts and Data</a>
+</nav>
+<hr>
+{{ content }}
+<footer>
+<p><a href="#top">Back to top</a> · <a href="{{ '/' | relative_url }}">Scripts and Data</a></p>
+<p>© 2026 <b>ABCD</b></p>
+</footer>
+</main>
+</body>
+</html>

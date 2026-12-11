@@ -1,0 +1,11 @@
+title: ABCD | Green Sands Business Case
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
