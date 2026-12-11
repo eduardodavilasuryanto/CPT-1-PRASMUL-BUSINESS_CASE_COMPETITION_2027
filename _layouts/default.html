@@ -50,5 +50,19 @@ GREEN SANDS BUSINESS CASE<br>
 <p>© 2026 <b>ABCD</b></p>
 </footer>
 </main>
+<script>
+(function () {
+  var site = new URL('{{ "/" | relative_url }}', location.href).href;
+  var links = document.querySelectorAll('a[href]');
+  for (var i = 0; i < links.length; i++) {
+    var u = new URL(links[i].getAttribute('href'), location.href);
+    var page = u.origin + u.pathname;
+    if (page === site || page === site + 'index.html') {
+      links[i].target = '_blank';
+      links[i].rel = 'noopener';
+    }
+  }
+})();
+</script>
 </body>
 </html>
