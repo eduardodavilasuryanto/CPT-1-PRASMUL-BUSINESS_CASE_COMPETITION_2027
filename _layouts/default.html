@@ -41,28 +41,16 @@ footer { text-align: center; font-size: 14px; border-top: 1px solid #000; margin
 <nav class="top" aria-label="Site">
 <b>ABCD</b><br>
 GREEN SANDS BUSINESS CASE<br>
-<a href="{{ '/final-report-v3.html' | relative_url }}">Final Report v3</a> · <a href="{{ '/' | relative_url }}">Scripts and Data</a>
+<a href="{{ '/final-report-v3.html' | relative_url }}">Final Report v3</a> · <a href="{{ '/' | relative_url }}" target="_blank" rel="noopener">Scripts and Data</a>
 </nav>
 <hr>
-{{ content }}
+{% assign site_link = '<a href="https://eduardodavilasuryanto.github.io/CPT-1-PRASMUL-BUSINESS_CASE_COMPETITION_2027/' %}
+{% assign site_link_new_tab = '<a target="_blank" rel="noopener" href="https://eduardodavilasuryanto.github.io/CPT-1-PRASMUL-BUSINESS_CASE_COMPETITION_2027/' %}
+{{ content | replace: site_link, site_link_new_tab }}
 <footer>
-<p><a href="#top">Back to top</a> · <a href="{{ '/' | relative_url }}">Scripts and Data</a></p>
+<p><a href="#top">Back to top</a> · <a href="{{ '/' | relative_url }}" target="_blank" rel="noopener">Scripts and Data</a></p>
 <p>© 2026 <b>ABCD</b></p>
 </footer>
 </main>
-<script>
-(function () {
-  var site = new URL('{{ "/" | relative_url }}', location.href).href;
-  var links = document.querySelectorAll('a[href]');
-  for (var i = 0; i < links.length; i++) {
-    var u = new URL(links[i].getAttribute('href'), location.href);
-    var page = u.origin + u.pathname;
-    if (page === site || page === site + 'index.html') {
-      links[i].target = '_blank';
-      links[i].rel = 'noopener';
-    }
-  }
-})();
-</script>
 </body>
 </html>
